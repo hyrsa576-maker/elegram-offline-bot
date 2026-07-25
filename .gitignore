@@ -1,0 +1,7 @@
+my_account.session
+.cache/
+.config/
+.ssh/
+__pycache__/
+*.session
+*.pyc
